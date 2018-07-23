@@ -6,6 +6,6 @@ Targeted user: for all Canadians
 * Alexa: Welcome to Transport Canada I can inform you about vehicle recalls.
   * _you can say search by recall number_
   * or [[search by vehicle]]
-  * [favorite vehicle.count > 0] or get me latest updates on my vehicles.
+  * [favorite vehicle.count > 0] or get latest updates on my vehicles.
 
 Note: items in italic will not be implemented in this POC.
