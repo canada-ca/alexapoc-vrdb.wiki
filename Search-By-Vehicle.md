@@ -13,9 +13,9 @@
 * Alexa: You can say I want details on the powertrain or on want the details on the engine or cancel
 
 Sample data:
-* Honda, Accord, 2014 
-* Honda, Civic, 2014
-* Volvo, S60, 2017 (structure component)
+* Honda, Accord, 2014 (electrical)
+* Honda, Civic, 2014 (powertrain and tires)
+* Volvo, S60, 2017 (structure)
 
 
 
